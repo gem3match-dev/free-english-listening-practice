@@ -1,5 +1,7 @@
 # Free English listening practice
 
+[![On VibeCruiser](https://vibecruiser.com/badge/gem3match-dev--free-english-listening-practice.svg)](https://vibecruiser.com/v/gem3match-dev--free-english-listening-practice?ref=badge)
+
 Two conversations from a 30-unit listening pack, given away in full: audio at both
 speeds, transcript, questions and answer key. A1 to B1.
 
