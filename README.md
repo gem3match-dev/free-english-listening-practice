@@ -30,8 +30,28 @@ page as well, because finding out after paying is worse than not buying.
 
 ## Licence
 
-The audio and text here are free to use, including in a classroom. No attribution.
-The paid pack is a separate product with its own terms.
+The audio and text **in this repo** are free to use, including in a classroom.
+No attribution. That covers unit 01 and unit 30, at both speeds.
+
+## The other 28 conversations
+
+The full pack is 30 conversations: 60 audio files, 150 questions, 150 gap fills,
+180 vocabulary items and a 42-page workbook, from $15:
+
+**https://longjiao5.gumroad.com/l/english-listening-practice**
+
+Unit 01 and unit 30 are the two you have here, so the difficulty range is already
+in the free part. What the paid pack adds is the middle — 28 conversations at the
+levels between them, plus the workbook.
+
+Two things worth knowing before you pay:
+
+- The voices are generated, not recorded with actors. Stated on the product page too.
+- Audio is 44.1 kHz mono MP3 at two speeds (100% and 80%). No video, no slides,
+  no app. It is audio files, a PDF workbook and answer keys.
+
+If that is what you need, [the pack is here](https://longjiao5.gumroad.com/l/english-listening-practice).
+If not, the two free units stand on their own.
 
 ## Rebuilding the page
 
